@@ -3,7 +3,6 @@
 /* Setup */
 
 const canvas = document.getElementById('pond');
-const hint = document.getElementById('hint');
 const title = document.getElementById('title');
 const clockFace = document.getElementById('clock');
 const calmMotion = matchMedia('(prefers-reduced-motion: reduce)');
@@ -676,7 +675,6 @@ function step(dt) {
     black = smooth(phaseTime / 1.8);
     if (phaseTime > 1.9) setPhase('loading');
   }
-  hint.classList.toggle('show', phase === 'swim' && !pointer.used && !resting);
 }
 
 function setPhase(name) { phase = name; phaseTime = 0; }
@@ -1214,8 +1212,8 @@ void main() {
 
 const gl = canvas.getContext('webgl2', { alpha: false, antialias: true, powerPreference: 'high-performance' });
 if (!gl) {
-  hint.textContent = 'This pond needs WebGL 2. Please try a newer browser.';
-  hint.classList.add('show');
+  title.textContent = 'This pond needs WebGL 2. Please try a newer browser.';
+  title.style.cssText = 'opacity: 1; font-size: 22px; padding: 0 20px';
   throw new Error('WebGL 2 is not available');
 }
 

@@ -1,6 +1,6 @@
 # Kohaku
 
-A little browser game about a koi named Kohaku and some lilies.
+A little browser game about a koi and some lilies.
 
 When I say little, I mean little. The total size is 79.4 KB :)
 

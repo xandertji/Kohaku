@@ -9,16 +9,6 @@ html, body { height: 100%; margin: 0; overflow: hidden; background: var(--water)
   touch-action: none; user-select: none; -webkit-user-select: none;
 }
 
-#hint {
-  position: fixed; left: 50%; bottom: max(28px, env(safe-area-inset-bottom));
-  width: max-content; max-width: calc(100% - 40px); margin: 0; padding: 10px 20px;
-  transform: translate(-50%, 8px); border-radius: 999px;
-  background: rgb(26 26 25 / .88); color: var(--petal);
-  font: 500 17px/1.35 Fredoka, "Trebuchet MS", sans-serif; text-align: center;
-  opacity: 0; pointer-events: none; transition: opacity 1.2s ease, transform 1.2s ease;
-}
-#hint.show { opacity: 1; transform: translate(-50%, 0); }
-
 #pond.resting { cursor: none; }
 
 /* Title between rounds. The rocking food tin below it is drawn on the canvas. */
