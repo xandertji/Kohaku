@@ -1,0 +1,42 @@
+:root { color-scheme: dark; --water: #030506; --petal: #fbc9ba; }
+
+*, *::before, *::after { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+
+html, body { height: 100%; margin: 0; overflow: hidden; background: var(--water); overscroll-behavior: none; }
+
+#pond {
+  position: fixed; inset: 0; width: 100%; height: 100%; display: block;
+  touch-action: none; user-select: none; -webkit-user-select: none;
+}
+
+#hint {
+  position: fixed; left: 50%; bottom: max(28px, env(safe-area-inset-bottom));
+  width: max-content; max-width: calc(100% - 40px); margin: 0; padding: 10px 20px;
+  transform: translate(-50%, 8px); border-radius: 999px;
+  background: rgb(26 26 25 / .88); color: var(--petal);
+  font: 500 17px/1.35 Fredoka, "Trebuchet MS", sans-serif; text-align: center;
+  opacity: 0; pointer-events: none; transition: opacity 1.2s ease, transform 1.2s ease;
+}
+#hint.show { opacity: 1; transform: translate(-50%, 0); }
+
+#pond.resting { cursor: none; }
+
+/* Title between rounds. The rocking food tin below it is drawn on the canvas. */
+#title {
+  position: fixed; left: 0; right: 0; bottom: 52%; margin: 0;
+  color: #f3dcc6; font: 400 clamp(56px, 11vmin, 104px)/1 "Playpen Sans", "Segoe Print", "Bradley Hand", cursive;
+  text-align: center; opacity: 0; pointer-events: none;
+}
+
+/* Clock shown while the pond rests. */
+#clock {
+  position: fixed; left: 0; right: 0; top: 25%; display: flex; justify-content: center;
+  transform: translateY(-50%); pointer-events: none; opacity: 0; transition: opacity 1.2s ease;
+  color: #ffe3c4; font: 300 clamp(96px, 21vw, 260px)/1 Quicksand, "Segoe UI Light", sans-serif;
+  text-shadow: 0 0 .06em rgb(255 176 96 / .35), 0 0 .35em rgb(255 140 60 / .22);
+}
+#clock.show { opacity: .8; transition: opacity 3.5s ease .8s; }
+#clock span { width: .64em; text-align: center; }
+#clock i { width: .34em; text-align: center; font-style: normal; transform: translateY(-.06em); animation: breathe 2s ease-in-out infinite; }
+@keyframes breathe { 50% { opacity: .25; } }
+@media (prefers-reduced-motion: reduce) { #clock i { animation: none; } }
