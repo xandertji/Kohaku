@@ -12,7 +12,7 @@ It's night, the pond is foggy, and someone just tipped a tin of fish flakes into
 
 ## How to play
 
-Download the files in the repo above and save them into a folder on your desktop. To start playing, simply double-click `index.html`, or right-click it and open it with your browser of preference.
+Download the files in the repo above (no need to download the assets folder) and save them into a folder on your desktop. To start playing, simply double-click `index.html`, or right-click it and open it with your browser of preference.
 
 - **Move your mouse** (or drag your finger) to push the lilies away. The koi follows you.
 - **Get to the flakes** and let the koi eat them all. The pond then fades out and a new one appears.
