@@ -1,10 +1,14 @@
 # Kohaku
 
+![The Kohaku title screen, with a small tin of fish food tilting below the name](assets/title-screen.webp)
+
 A little browser game about a koi named Kohaku and some lilies.
 
-When I say little, I mean little. The total size is 79.4 KB :)
+When I say little, I mean little. The game itself is 79.4 KB :)
 
 It's night, the pond is foggy, and someone just tipped a tin of fish flakes into the water. Sweep the lily pads aside and lead your koi around the rocks to its dinner. There's no score, no timer and no way to lose.
+
+![An orange koi swimming between lily pads on a foggy night pond, beside a glowing lantern](assets/pond.webp)
 
 ## How to play
 
@@ -18,11 +22,13 @@ Download the files in the repo above and save them into a folder on your desktop
 
 Stop moving the cursor for 10 seconds and the pond settles down. The flakes fade, the lights dim, a 24-hour clock appears and the koi swims wherever it likes. Move the mouse to pick up where you left off.
 
+![The dimmed pond at rest, with a large clock reading 20:48 and the koi swimming below it](assets/resting-clock.webp)
+
 ## What's in the water
 
 - Every pond is different, and so are the markings on every koi.
 - The lilies drift on a small real-time water simulation, so they swirl, bump into each other and float back.
-- There are no image or sound files. The lilies, rocks, lanterns, food tin and water sounds are all made in code when the game loads.
+- The game uses no image or sound files. The lilies, rocks, lanterns, food tin and water sounds are all made in code when the game loads.
 
 ## Files
 
@@ -31,6 +37,7 @@ Stop moving the cursor for 10 seconds and the pond settles down. The flakes fade
 | `index.html` | The page |
 | `styles.css` | The title screen and clock |
 | `script.js` | Everything else |
+| `assets/` | Screenshots for this page. The game doesn't need them |
 
 It's plain HTML, CSS and JavaScript with WebGL 2. There are no libraries and nothing to install or build.
 
